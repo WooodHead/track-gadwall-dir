@@ -1,0 +1,257 @@
+{
+  "slug": "self-hosted-analytics-umami-plausible-matomo-tco",
+  "locale": "en",
+  "title": "Self-Hosted Analytics TCO: Umami, Plausible & Matomo",
+  "summary": "Compare MIT, AGPL-3.0, and GPL-3.0 license rules alongside typical database, backup, and upgrade responsibilities.",
+  "updatedAt": "2026-12-20",
+  "readMin": 7,
+  "sections": [
+    {
+      "heading": "Why a $0 license rarely means $0 total cost",
+      "paragraphs": [
+        "Open-source analytics removes the recurring license invoice, not the engineering bill. Even when GitHub shows $0 for the source code, your team still owns servers, database storage, TLS certificates, backups, upgrades, and troubleshooting.",
+        "This guide compares Umami, Plausible Analytics, Matomo, and 15 self-hosted open-source repositories tracked in TrackGadwall as of December 2026. All license names, GitHub star counts, and managed Cloud tiers come directly from our catalog; infrastructure sizing is discussed qualitatively by responsibility rather than guessed cloud vendor quotes.",
+        "Important note: This guide is for informational budgeting and procurement reference only. It is not legal, software-licensing, GDPR, ePrivacy, or formal compliance advice. Confirm license obligations and regulatory requirements with qualified legal counsel before deploying."
+      ]
+    },
+    {
+      "heading": "Umami, Plausible, and Matomo alongside hybrid alternatives",
+      "paragraphs": [
+        "Teams evaluating self-hosted analytics usually start with Umami, Plausible Analytics, or Matomo, then cross-check newer hybrid tools that pair an open-source codebase with a predictable Cloud tier. Comparing the software license next to the vendor's published entry pricing shows how much operational burden you are actually trading away.",
+        "The table below summarizes verified December 2026 catalog data for Umami, Plausible Analytics, Matomo, and five widely compared alternatives. Where our catalog does not record a license string or GitHub star count (such as OpenReplay), it is marked as not listed rather than assumed."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "License (catalog)",
+          "GitHub stars",
+          "Official Cloud / managed tier (USD, Dec 2026)",
+          "Notable boundary"
+        ],
+        "rows": [
+          [
+            "Umami",
+            "MIT",
+            "40,911",
+            "Hobby $0 (100k events, 1 site, 1 seat); Pro $20/mo (1M events, 20 sites, 10 seats)",
+            "Pro adds $3/100k extra events and $5/1k session recordings"
+          ],
+          [
+            "Plausible Analytics",
+            "AGPL-3.0",
+            "30,180",
+            "At 10k views/mo: Starter $9 ($7.50 ann), Growth $14 ($11.67 ann), Business $19 ($15.83 ann)",
+            "Starter 1 site; Growth 3 sites/3 seats; Business 10 sites/10 seats; 30-day trial; scales to 10M+"
+          ],
+          [
+            "Matomo",
+            "GPL-3.0",
+            "22,105",
+            "Self-hosted ($0 GPL-3.0) listed in catalog; managed pricing verified separately",
+            "Broad suite; check official site for any paid plugin or hosted cloud fees"
+          ],
+          [
+            "PostHog",
+            "MIT (core)",
+            "41,668",
+            "Free $0/mo (1M events, 5k recordings, 1M flag requests, unlimited seats) + PAYG",
+            "Open-core repository; verify which features sit outside the MIT core"
+          ],
+          [
+            "Rybbit",
+            "AGPL-3.0",
+            "13,512",
+            "Annual billing: Standard $13/mo (5 sites, 3 seats); Pro $26/mo",
+            "Cookieless 11 KB script; Pro includes unlimited sites/seats, recordings, and 5-yr retention"
+          ],
+          [
+            "OpenPanel",
+            "AGPL-3.0",
+            "7,401",
+            "Self-hosted ($0 AGPL-3.0) listed in catalog",
+            "Open-source web and product analytics platform; excludes hosting"
+          ],
+          [
+            "Swetrix",
+            "AGPL-3.0",
+            "1,241",
+            "Standard $19/mo (10 sites, 10 seats); Plus $39/mo (100 sites, 25 seats)",
+            "50M event ceiling listed on Cloud tiers; Cloud trial available"
+          ],
+          [
+            "OpenReplay",
+            "Not listed in catalog",
+            "Not listed",
+            "Dedicated Cloud VM from $199/mo ($0.276/hr)",
+            "Dedicated VM lists no caps on users, recordings, or retention; OSS core free"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "What MIT, AGPL-3.0, GPL-3.0, Apache-2.0, and EUPL-1.2 mean for buyers",
+      "paragraphs": [
+        "Open-source licenses do not affect a company running an unmodified dashboard internally the same way they affect a SaaS vendor modifying code and reselling access. Procurement teams should still note the license family early so legal review is not a late surprise.",
+        "Always check whether a project carries a '(core)' marker. That indicates parts of the vendor's commercial offering may live under separate proprietary terms, which matters if your team expects specific SSO, permissioning, or reporting modules in the free build."
+      ],
+      "bullets": [
+        "Permissive licenses (MIT, Apache-2.0): Generally allow internal use, modification, and commercial redistribution with attribution notices. Apache-2.0 also addresses patent grants in its license text. Seen on Umami (MIT), GoAccess (MIT), Evidence (MIT), Jitsu (MIT), Ackee (MIT), Counterscale (MIT), Apache Superset (Apache-2.0), Snowplow (Apache-2.0), Shynet (Apache-2.0), Litlyx (Apache-2.0), and Medama (Apache-2.0).",
+        "Open-core variants (MIT (core), Apache-2.0 (core)): The base codebase uses a permissive license, while selected commercial or enterprise modules may require a separate paid license. Seen on PostHog (MIT (core)), Lightdash (MIT (core)), and Highlight.io (Apache-2.0 (core)).",
+        "Strong copyleft (GPL-3.0): Distributing modified versions generally triggers source-code sharing duties under GPL-3.0 terms. Running Matomo unmodified on your own server differs from bundling modified Matomo code inside a distributed product; check with counsel before changing or redistributing it.",
+        "Network copyleft (AGPL-3.0): Extends copyleft obligations to users interacting with modified software over a network. Seen on Plausible Analytics, Rybbit, OpenPanel, and Swetrix. If you plan to fork, white-label, or embed analytics into a paid SaaS product, involve legal counsel before writing code.",
+        "European copyleft (EUPL-1.2): Used by GoatCounter. Like other copyleft licenses, modifications redistributed or offered as a service carry specific source-sharing terms worth reviewing if you intend to customize the code."
+      ]
+    },
+    {
+      "heading": "Catalog snapshot: 15 self-hosted open-source repositories",
+      "paragraphs": [
+        "Beyond the headline alternatives above, TrackGadwall tracks 15 repositories classified purely as self-hosted open source ($0 license, excluding hosting). They do not all solve the same job: some read raw server logs, some stream events to your warehouse, and others power BI dashboards on top of SQL databases.",
+        "Before picking a repository solely by GitHub stars, verify the last update date and match its job to your stack. Repository activity and star counts below reflect our December 20, 2026 catalog snapshot."
+      ],
+      "table": {
+        "headers": [
+          "Repository / Tool",
+          "License",
+          "GitHub stars",
+          "Last updated",
+          "Primary category / note from catalog"
+        ],
+        "rows": [
+          [
+            "Apache Superset",
+            "Apache-2.0",
+            "76,038",
+            "2026-12-20",
+            "BI and dashboarding layer on existing SQL databases"
+          ],
+          [
+            "Matomo",
+            "GPL-3.0",
+            "22,105",
+            "2026-12-20",
+            "Full self-hosted web analytics suite"
+          ],
+          [
+            "GoAccess",
+            "MIT",
+            "21,222",
+            "2026-12-19",
+            "Real-time web server log analyzer and interactive viewer"
+          ],
+          [
+            "Highlight.io",
+            "Apache-2.0 (core)",
+            "9,399",
+            "2026-12-10",
+            "Self-hosted core repository; verify open-core module split"
+          ],
+          [
+            "OpenPanel",
+            "AGPL-3.0",
+            "7,401",
+            "2026-12-18",
+            "Open-source web and product analytics platform"
+          ],
+          [
+            "Evidence",
+            "MIT",
+            "7,207",
+            "2026-12-18",
+            "Code-based BI alternative built on queries and templates"
+          ],
+          [
+            "Snowplow",
+            "Apache-2.0",
+            "7,054",
+            "2026-12-18",
+            "Event collection pipeline feeding data stores from sites and apps"
+          ],
+          [
+            "Lightdash",
+            "MIT (core)",
+            "6,303",
+            "2026-12-15",
+            "Open-core BI and metrics layer"
+          ],
+          [
+            "GoatCounter",
+            "EUPL-1.2",
+            "6,271",
+            "2026-09-27",
+            "Lightweight open-source web analytics"
+          ],
+          [
+            "Jitsu",
+            "MIT",
+            "5,163",
+            "2026-12-20",
+            "Event capture and streaming from web, apps, and servers"
+          ],
+          [
+            "Ackee",
+            "MIT",
+            "4,735",
+            "2026-12-20",
+            "Node.js privacy-focused self-hosted web analytics"
+          ],
+          [
+            "Shynet",
+            "Apache-2.0",
+            "3,154",
+            "2026-03-15",
+            "Privacy-friendly analytics supporting cookie-less and JS-free setups"
+          ],
+          [
+            "Counterscale",
+            "MIT",
+            "2,230",
+            "2026-12-16",
+            "Lightweight tracker for traffic, product events, or sessions"
+          ],
+          [
+            "Litlyx",
+            "Apache-2.0",
+            "1,744",
+            "2025-12-03",
+            "Cookieless European web analytics project; check release cadence"
+          ],
+          [
+            "Medama",
+            "Apache-2.0",
+            "649",
+            "2026-12-17",
+            "Minimal self-hostable web analytics project"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Operational cost buckets: small vs. medium deployments",
+      "paragraphs": [
+        "Cloud hosting quotes vary widely by region, provider, and reservation commitments, so inventing a single monthly VPS figure can mislead procurement teams. A safer way to budget is to list every operational responsibility and estimate both infrastructure size class and recurring engineering hours.",
+        "For a small deployment (low-to-moderate pageviews, few dashboards, no session recordings), a single modest server plus managed database or scheduled disk snapshots often handles daily traffic. Once you add multi-site reporting, heavy custom events, analytical queries over multi-year history, or session recordings, storage growth and query isolation push you toward separate application, database, and object-storage layers."
+      ],
+      "bullets": [
+        "Compute and runtime: Lightweight web stats (Ackee, GoatCounter, Medama, GoAccess) run comfortably in a small single-node footprint. Full product analytics, event streaming (Snowplow, Jitsu), or BI stacks (Apache Superset, Lightdash) demand multi-service coordination, queue workers, and separate memory budgets.",
+        "Database storage and retention: Raw event tables and indexes grow faster than headline monthly pageviews suggest. Session recording payloads require substantially more storage and I/O than pageview counters, so define retention windows before sizing disks.",
+        "Backups and restore drills: Automated snapshots are not enough on their own. Budget time to test restores to an isolated server, verify encryption, and store off-site copies separately from production credentials.",
+        "Upgrades, patches, and schema migrations: Major releases can include slow database migrations, container runtime bumps, or breaking tracking-script changes. Medium-sized teams usually maintain a staging copy to test upgrades before touching live reporting.",
+        "Security, TLS, and reverse proxy: Public tracking endpoints sit on the open internet. Expect ongoing work for TLS certificate renewal, firewall rules, rate limiting, SSO/admin access locks, and spam or bot traffic filtering.",
+        "Monitoring and on-call hours: If marketing attribution, funnel conversion reports, or product alerts stop updating silently, someone has to notice and fix it. Count the internal hourly rate for investigation, not just server bills."
+      ]
+    },
+    {
+      "heading": "When managed Cloud is cheaper than self-hosting",
+      "paragraphs": [
+        "Many teams discover a sharp break-even point once they assign a realistic hourly value to engineering time. Even a couple of maintenance hours per month often exceeds the monthly fee of an entry-level managed plan.",
+        "Compare your internal maintenance estimate against verified December 2026 entry tiers before committing to self-hosting: Umami Pro costs $20/mo (1M events, 20 sites, 10 seats, plus overages if exceeded); Plausible runs $9–$19/mo at 10k views (discounted ~17% annually); Rybbit starts at $13/mo Standard or $26/mo Pro billed annually; Swetrix starts at $19/mo Standard; PostHog gives 1M events and 5k recordings free monthly before PAYG kicks in; and OpenReplay offers a dedicated managed VM starting at $199/mo ($0.276/hr) when you need heavy session recording without per-seat or retention caps."
+      ],
+      "bullets": [
+        "Favor managed Cloud when: You have fewer than two engineers maintaining production infrastructure, want predictable billing under $50/mo, need quick deployment with zero schema migration work, or want vendor-run backups and uptime monitoring.",
+        "Favor self-hosting when: Internal policy requires strict single-tenant control over raw analytics tables, traffic or recording volumes trigger steep Cloud tier jumps, you already operate shared databases and backup automation, or you need direct SQL access next to existing warehouse data.",
+        "Ask one sanity-check question before signing off: If the single engineer who deployed the analytics container leaves next quarter, how many hours will it take another teammate to upgrade it safely without dropping event data?",
+        "Notice disclaimer: Pricing, star counts, and license labels reflect TrackGadwall's December 2026 catalog snapshot and are provided for budgeting reference only, not formal vendor quotes or legal advice."
+      ]
+    }
+  ]
+}

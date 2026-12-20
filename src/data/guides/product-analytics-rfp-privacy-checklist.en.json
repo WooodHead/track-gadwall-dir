@@ -1,0 +1,226 @@
+{
+  "slug": "product-analytics-rfp-privacy-checklist",
+  "locale": "en",
+  "title": "Analytics RFP & Privacy Evaluation Checklist",
+  "summary": "Key buyer questions covering data retention, sampling rules, cookie-less setup, raw data export, recording masking, and renewal pricing.",
+  "updatedAt": "2026-12-20",
+  "readMin": 7,
+  "sections": [
+    {
+      "heading": "How to use this procurement checklist",
+      "paragraphs": [
+        "Most analytics renewals go sideways for predictable reasons: unexpected tier jumps, missing raw exports, unclear session recording masking, or retention limits discovered right before an annual board review. Sending the same written checklist to every shortlisted vendor lets finance, engineering, and legal review answers side by side.",
+        "This checklist references verified December 2026 catalog data from TrackGadwall across commercial platforms, hybrid open-source tools, and self-hosted stacks. Where a specific limit is cited (for example Hotjar Free's 1-month retention or Rybbit Pro's 5-year retention), it comes directly from our catalog notes; always confirm binding order-form terms before signing.",
+        "Important note: This document is an informational procurement and budgeting checklist only. It is not legal, GDPR, ePrivacy, CCPA, or formal privacy compliance advice. Have qualified counsel validate your consent banners, data processing agreements, and cross-border transfer rules."
+      ]
+    },
+    {
+      "heading": "Data retention, sampling rules, and accuracy",
+      "paragraphs": [
+        "Two tools showing similar headline event prices can behave very differently once your project crosses 12 months of history or spikes during a launch week. Ask vendors to put retention windows and sampling triggers in writing rather than relying on sales demos.",
+        "Verify whether historical data expires automatically or turns read-only, and ask whether raw event records and aggregated charts share the same retention clock."
+      ],
+      "bullets": [
+        "Exact retention duration by tier: Ask for separate windows on raw events, aggregated reports, and session recordings. Catalog examples show wide variation—Hotjar Free lists 1 month retention, Rybbit Pro lists 5-year retention, Pirsch lists unlimited retention on its 10k tier, and OpenReplay Dedicated Cloud lists no retention cap.",
+        "Sampling thresholds: Does the platform sample dashboards, funnels, or session recordings automatically once traffic surges? If sampling turns on, can your team see an indicator in exports and disable it without buying an enterprise add-on?",
+        "Bot, crawler, and internal-traffic filtering: Ask how automated scrapers, preview bots, and office IP addresses are filtered, and whether filtered events still count toward your billable monthly quota.",
+        "Event definition consistency: Confirm whether a pageview, custom property event, and autocaptured click each count as one billable event or carry separate multipliers.",
+        "Backfill and deletion SLAs: Ask how long historical deletion requests take for a specific user identifier, and confirm whether retroactive event corrections or backfill imports consume monthly allowances."
+      ]
+    },
+    {
+      "heading": "Cookie-less setup, consent scope, and recording masking",
+      "paragraphs": [
+        "Several tools in our catalog emphasize cookie-less tracking—including Fathom Analytics, Plausible Analytics, Rybbit, Swetrix, Cabin, Litlyx, and Shynet. Do not assume that the phrase 'cookieless' automatically eliminates all regional notice or consent obligations; confirm technical behavior and ask legal counsel to decide what banner rules apply in each target country.",
+        "When adding session recordings or heatmaps (such as PostHog, Mixpanel, Hotjar, OpenReplay, Umami, or Rybbit), masking defaults become the single highest-risk review item."
+      ],
+      "bullets": [
+        "Identifiers and browser storage: Ask whether tracking writes cookies, localStorage, or sessionStorage, and how unique daily visitors are counted without persistent cross-day identifiers.",
+        "IP address handling and hosting region: Request written documentation on whether full client IP addresses are stored, truncated, or hashed before storage, and confirm which geographic region processes and stores raw data.",
+        "First-party proxy and ad-blocker routing: Ask if custom-domain proxying is included in base pricing or billed extra, and whether it changes how IP addresses and referrer headers are handled.",
+        "Session recording default masking: Verify whether text inputs, passwords, payment fields, and sensitive text nodes are masked by default at capture time inside the browser (before leaving the visitor's device) rather than only blurred in the admin UI.",
+        "Allowlist vs. blocklist mode: Ask if teams can invert masking to hide everything by default and selectively reveal safe UI labels—essential on checkout, account, healthcare-adjacent, or admin pages.",
+        "URL query string stripping: Confirm you can strip reset tokens, email addresses, invoice IDs, or personal names from recorded URLs and referrer strings prior to ingestion."
+      ]
+    },
+    {
+      "heading": "Raw data export, portability, and exit paths",
+      "paragraphs": [
+        "Vendor lock-in rarely hurts on day one; it hurts 18 months later when pricing doubles and historical cohorts cannot leave the platform. Before signing, test a full export in the free tier or trial using real sample events.",
+        "Open-source or event-streaming alternatives lower switching friction. Teams that want direct ownership of raw events often pair collection layers such as Snowplow (Apache-2.0, 7,054 stars) or Jitsu (MIT, 5,163 stars) with reporting tools such as Apache Superset (Apache-2.0, 76,038 stars), Lightdash (MIT (core), 6,303 stars), or Evidence (MIT, 7,207 stars)."
+      ],
+      "bullets": [
+        "Full raw export format: Ask for CSV, JSON/Parquet, REST API, or scheduled warehouse sync exports covering raw timestamps, event names, and custom properties—not just screenshot PDFs or aggregated daily totals.",
+        "Rate limits and exit fees: Confirm whether bulk historical exports after cancellation are allowed during a grace window (for example 30 days) at zero extra fee.",
+        "Script weight and loading behavior: Ask for the exact compressed script size and async loading behavior so frontend teams can verify Core Web Vitals impact (for example, TrackGadwall's catalog notes an 11 KB script for Rybbit).",
+        "Self-host fallback option: Check whether you can move to a self-hosted build if Cloud fees rise, and verify its license terms first (MIT on Umami, MIT (core) on PostHog, AGPL-3.0 on Plausible Analytics, Rybbit, and Swetrix, GPL-3.0 on Matomo)."
+      ]
+    },
+    {
+      "heading": "Pricing traps, caps, and renewal checklist",
+      "paragraphs": [
+        "Before approving an order form, run your expected workload at 1x, 2x, and 5x scale across events, recordings, seats, and sites. The table below pairs verified December 2026 catalog pricing facts with the exact contract question you should ask each vendor."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Billing model",
+          "Verified Dec 2026 entry / reference",
+          "Main cap or overage trigger",
+          "RFP question to confirm"
+        ],
+        "rows": [
+          [
+            "Plausible Analytics",
+            "Traffic tiered",
+            "10k/mo: $9 Starter ($7.50 ann), $14 Growth ($11.67 ann), $19 Business ($15.83 ann)",
+            "Site and seat caps (1 / 3 / 10) plus pageview tiers up to 10M+",
+            "What happens during a 1-week traffic spike above tier—grace period or auto-upgrade?"
+          ],
+          [
+            "Fathom Analytics",
+            "Traffic tiered",
+            "$15 (100k) / $25 (200k) / $45 (500k) per mo (~17% annual discount)",
+            "Monthly pageview bracket; includes 50 sites & unlimited seats",
+            "Confirm renewal lock and whether excluded bot hits count toward views."
+          ],
+          [
+            "Simple Analytics",
+            "Traffic tiered",
+            "Free hobby (1u, 5 sites); paid $20/mo base (100k views)",
+            "Extra team member adds $20/mo per seat",
+            "If we add 4 reviewers, what is the full annual seat bill alongside traffic jumps?"
+          ],
+          [
+            "Cabin",
+            "Traffic tiered",
+            "Free (10k, 1 domain); Plus $14/mo (100k, 10 domains, 2 seats); Pro $45/mo (500k, 50 domains)",
+            "Domain, seat, and pageview ceilings",
+            "Confirm raw export availability and seat add-on cost on Plus vs. Pro."
+          ],
+          [
+            "Pirsch",
+            "Traffic tiered",
+            "10k/mo: $6 Standard / $12 Plus (50 sites, unlimited members & retention)",
+            "Pageview brackets beyond 10k; 30-day free trial",
+            "Confirm exact higher-volume monthly brackets and Plus feature differences."
+          ],
+          [
+            "Umami",
+            "Event metered / OSS",
+            "Hobby $0 (100k, 1 site); Pro $20/mo (1M, 20 sites, 10 seats); MIT self-hosted",
+            "$3/100k extra events & $5/1k session recordings on Pro",
+            "Can we set hard monthly spending caps to prevent runaway overage invoices?"
+          ],
+          [
+            "PostHog",
+            "Event metered / OSS",
+            "Free $0/mo (1M events, 5k recordings, 1M flag requests, unlimited seats) + PAYG",
+            "Metered overages across separate product modules",
+            "Verify per-product billing alerts and which features require paid tiers outside MIT (core)."
+          ],
+          [
+            "Mixpanel",
+            "Event metered",
+            "Free: unlimited seats, 1M events, 10k recordings; Growth base $0 (up to 2M ev, 25k rec)",
+            "Usage overages beyond included allowances",
+            "Confirm unit rates past 2M events / 25k recordings and annual commit discounts."
+          ],
+          [
+            "Hotjar",
+            "Traffic tiered",
+            "Free (1 project, 1-mo retention); Growth 7k $39 ann ($49 mo); Plus $79/$99; Scale $114/$148",
+            "Session/volume tiers; ~20% annual discount (now under Contentsquare)",
+            "Confirm retention length, masking controls, and legacy vs. Contentsquare contract terms."
+          ],
+          [
+            "Rybbit",
+            "Traffic tiered / OSS",
+            "Annual: $13/mo Standard (5 sites, 3 seats); $26/mo Pro; AGPL-3.0 self-hosted",
+            "Site/seat caps on Standard; Pro adds unlimited sites/seats, recordings & 5-yr retention",
+            "Verify monthly vs. annual rate difference and session recording storage caps."
+          ],
+          [
+            "Swetrix",
+            "Traffic tiered / OSS",
+            "$19/mo Standard (10 sites, 10 seats); $39/mo Plus (100 sites, 25 seats); AGPL-3.0 OSS",
+            "50M event ceiling listed in catalog tiers",
+            "Confirm retention duration and whether custom alerting is included in Standard."
+          ],
+          [
+            "OpenReplay",
+            "Dedicated VM / OSS",
+            "Dedicated Cloud from $199/mo ($0.276/hr); OSS core free",
+            "No caps listed on users, recordings, or retention; compute/storage sizing matters",
+            "Confirm exact VM storage sizing for expected recording volume and upgrade SLA."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Suggested RFP scoring rubric (100 points)",
+      "paragraphs": [
+        "Copy the weighting table below into your procurement worksheet and adjust weights to match your team. Give each vendor written evidence—contract links, security PDFs, or recorded sandbox tests—before assigning final points.",
+        "Reminder: All pricing figures in TrackGadwall reflect published vendor list prices verified as of December 2026 for budgeting reference only. This guide is not legal, GDPR, ePrivacy, or formal compliance advice."
+      ],
+      "table": {
+        "headers": [
+          "Criterion",
+          "Suggested weight",
+          "What to verify in demo or contract",
+          "Red flag to investigate"
+        ],
+        "rows": [
+          [
+            "Metric fit & counting accuracy",
+            "15%",
+            "Clear pageview/event definitions, bot filtering, funnel/cohort parity against server logs",
+            "Cannot explain discrepancies or bills known bot hits"
+          ],
+          [
+            "Cost predictability at 3x growth",
+            "20%",
+            "Published bracket table, hard spend caps, seat/site add-on pricing, annual vs. monthly delta",
+            "Opaque overages or surprise seat multipliers at renewal"
+          ],
+          [
+            "Retention & sampling clarity",
+            "10%",
+            "Separate retention clocks for events vs. recordings; explicit zero-sampling or toggle rules",
+            "Short retention hidden in footnotes or silent dashboard sampling"
+          ],
+          [
+            "Privacy defaults & recording masking",
+            "15%",
+            "Browser-side masking defaults, query-string stripping, IP truncation, data residency region",
+            "Masking only in admin playback UI or unclear subprocessor list"
+          ],
+          [
+            "Raw export & exit portability",
+            "15%",
+            "Working API/CSV/warehouse raw export tested in trial; zero-fee cancellation export window",
+            "Aggregated exports only or paid add-on required to extract own history"
+          ],
+          [
+            "License & self-host optionality",
+            "10%",
+            "Exact license reviewed by legal if self-hosting or modifying (MIT / Apache-2.0 / GPL-3.0 / AGPL-3.0)",
+            "Unclear split between open-source core and paid enterprise features"
+          ],
+          [
+            "Security & vendor stability",
+            "10%",
+            "SSO/MFA availability, RBAC permissions, incident history, DPA and subprocessor change notice",
+            "No MFA, shared team passwords, or missing deletion workflow"
+          ],
+          [
+            "Renewal terms & SLA",
+            "5%",
+            "Renewal price-cap language, cancellation notice window (e.g. 30 days), support response hours",
+            "Auto-renewal with uncapped uplift or 90-day early lock-in"
+          ]
+        ]
+      }
+    }
+  ]
+}

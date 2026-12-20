@@ -1,0 +1,201 @@
+{
+  "slug": "pageview-event-volume-tier-jumps",
+  "locale": "en",
+  "title": "Pageview & Event Volume Tier Jumps Explained",
+  "summary": "See where traffic growth triggers steep upgrades across Plausible, Fathom, PostHog, Mixpanel, Seline, Umami Cloud, and Inspectlet.",
+  "updatedAt": "2026-12-20",
+  "readMin": 8,
+  "sections": [
+    {
+      "heading": "Why Traffic Growth Rarely Raises Bills Smoothly",
+      "paragraphs": [
+        "Most buyers assume doubling monthly traffic will roughly double their analytics bill. On real vendor pricing tables, costs jump in jagged steps: a single pageview or session over a cap can bump a team into a tier that costs 67% to 322% more.",
+        "Only two products in our published dataset—Umami Cloud Pro and Statsig Pro—publish exact per-100k-event overage rates alongside their base subscription. Everyone else in the volume-tiered group relies on stair-step brackets, while PostHog and Mixpanel switch from monthly free allowances into pay-as-you-go metering.",
+        "Every number below comes from public USD list prices verified on December 20, 2026. Treat these calculations as budgeting references only, never as formal vendor quotes or legal and privacy compliance advice."
+      ],
+      "bullets": [
+        "Step-bracket pricing (Seline, Fathom, Aptabase, Cabin, Kissmetrics, Inspectlet, Lucky Orange, Crazy Egg, Hotjar, LiveSession): crossing the cap by even 1% moves the entire bill to the next full tier.",
+        "Metered overages (Umami Cloud Pro, Statsig Pro): extra blocks of 100k events or 1k recordings add smaller incremental charges on top of a fixed base fee.",
+        "Free-allowance cliff (PostHog, Mixpanel): bills stay at $0 through 1M–2M events, then transition to PAYG metering once usage exceeds free caps."
+      ]
+    },
+    {
+      "heading": "Web & Mobile Bracket Jumps: Seline, Fathom, Aptabase, Cabin, Plausible & Kissmetrics",
+      "paragraphs": [
+        "Seline publishes the most complete ladder in TrackGadwall's web-analytics catalog, making it the clearest example of how unit cost falls even while total monthly bills jump sharply. At 10k events ($9/mo), you effectively pay $900 per 1M events; at 100k ($24/mo), $240 per 1M; at 500k ($59/mo), $118 per 1M; at 1M ($99/mo), $99 per 1M; at 5M ($249/mo), $49.80 per 1M; and at 10M ($349/mo), $34.90 per 1M.",
+        "The steepest percentage jump across these web and mobile tools happens right when products outgrow entry brackets. Aptabase quadruples from $10/mo (200k) to $40/mo (1M, +300%), then jumps another +250% to $140/mo (5M). Cabin more than triples from $14/mo (100k) to $45/mo (500k, +221%), and Kissmetrics jumps from $99/mo (500k) to $299/mo (2M, +202%).",
+        "Note on Plausible: our catalog snapshot captures the 10k/mo pageview entry tiers only—Starter $9/mo ($7.50 annual, 1 site/1 seat), Growth $14/mo ($11.67 annual, 3 sites/3 seats), and Business $19/mo ($15.83 annual, 10 sites/10 seats)—and notes that Plausible scales above 10M views on its site. Even with zero traffic growth, expanding from 1 site to 4 sites at 10k views pushes the bill up +111% ($9 to $19/mo)."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Tier Progression (Monthly USD)",
+          "Volume Multiple",
+          "Price Jump (%)",
+          "Annual Discount / Note"
+        ],
+        "rows": [
+          [
+            "Seline",
+            "10k $9 → 100k $24",
+            "10×",
+            "+167% (2.67×)",
+            "$7 → $20 / mo annual"
+          ],
+          [
+            "Seline",
+            "100k $24 → 500k $59 → 1M $99",
+            "5× then 2×",
+            "+146%, then +68%",
+            "$20 → $49 → $82.50 annual"
+          ],
+          [
+            "Seline",
+            "1M $99 → 5M $249 → 10M $349",
+            "5× then 2×",
+            "+152%, then +40%",
+            "Yearly saves 2 mo (~17%); 5M $207.50 ann"
+          ],
+          [
+            "Fathom",
+            "100k $15 → 200k $25 → 500k $45",
+            "2× then 2.5×",
+            "+67%, then +80%",
+            "50 sites, unlim. seats; $12.50 / $20.83 / $37.50 ann"
+          ],
+          [
+            "Aptabase",
+            "Free 20k → $10 (200k) → $40 (1M) → $140 (5M)",
+            "10× / 5× / 5×",
+            "+300%, then +250%",
+            "No overage fees; top plans reach $450/mo"
+          ],
+          [
+            "Cabin",
+            "Free 10k → $14 (100k) → $45 (500k)",
+            "10× then 5×",
+            "+221% (3.21×) Plus→Pro",
+            "1/1 Free; 2 seats/10 sites Plus; 50 sites Pro"
+          ],
+          [
+            "Kissmetrics",
+            "Free 100k → $99 (500k) → $299 (2M)",
+            "5× then 4×",
+            "+202% (3.02×) Growth→Power",
+            "Free tier limited to 3 seats"
+          ],
+          [
+            "Plausible (10k)",
+            "Starter $9 → Growth $14 → Business $19",
+            "1× (same 10k)",
+            "+56%, then +36% (+111% total)",
+            "~17% ann ($7.50 / $11.67 / $15.83); scales to 10M+"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Metered Overages Worked Out: Umami Cloud, Statsig, PostHog & Mixpanel",
+      "paragraphs": [
+        "Worked examples make metered billing much easier to compare against fixed brackets. On Umami Cloud Pro ($20/mo base covering 1M events, 20 sites, 10 seats, and 0 recordings), every extra 100k events adds $3 and every 1k session recordings adds $5.",
+        "That linear formula produces very different bills depending on whether events or recordings drive growth. At 2M events and 0 recordings, Umami Pro costs $20 + $30 = $50/mo (+150%). At 5M events and 0 recordings, it costs $20 + $120 = $140/mo—still well below Seline's $249/mo 5M monthly tier. At 10M events and 0 recordings, it totals $20 + $270 = $290/mo. Turn on session recordings, however, and costs climb quickly: 5M events plus 20k recordings hits $20 + $120 + $100 = $240/mo, and 1M events plus 5k recordings already hits $45/mo.",
+        "Statsig Pro shows the opposite crossover. Its $150/mo base covers 5M events and 100k session recordings, charging $5 per 100k extra events. At 5M events with 20k recordings, Statsig Pro ($150/mo) actually undercuts Umami Cloud Pro ($240/mo) because recordings are included. Push events past 5M, though, and Statsig rises steeply: 6M events costs $200/mo (+33%) and 10M events costs $400/mo (+167%), surpassing both Umami Pro ($290 at 0 rec) and Seline's 10M monthly price ($349/mo).",
+        "PostHog and Mixpanel remain at $0 longest—up to 1M events / 5k recordings on PostHog (plus 1M flag requests) and 1M / 10k Free or 2M / 25k Growth Base on Mixpanel. Because our catalog snapshot does not record their exact per-event PAYG rates past those allowances, teams approaching 1M–2M monthly events should plug live pricing directly from PostHog and Mixpanel's websites before forecasting 5M–10M budgets."
+      ],
+      "bullets": [
+        "Umami Pro · 1M events, 0 recordings: $20/mo base.",
+        "Umami Pro · 1M events, 5k recordings: $20 + $25 = $45/mo (recordings exceed base fee).",
+        "Umami Pro · 2M events, 10k recordings: $20 + $30 + $50 = $100/mo.",
+        "Umami Pro · 5M events, 0 vs 20k recordings: $140/mo without recordings vs $240/mo with 20k recordings.",
+        "Statsig Pro · 5M / 6M / 10M events (up to 100k recordings included): $150 / $200 (+33%) / $400 (+167%)."
+      ]
+    },
+    {
+      "heading": "Session Recording Tier Cliffs: Where Bills Quadruple Overnight",
+      "paragraphs": [
+        "The sharpest jump cliffs in TrackGadwall's entire directory sit inside session recording tools. Lucky Orange (annual billing, 20% off monthly) moves from $32/mo (3.5k sessions) to $72/mo (10k, +125%), $199/mo (50k, +176%), and $839/mo (300k, +322% or 4.22×). On monthly billing, Scale reaches $1,049/mo—saving $210/mo with annual billing only makes sense if you consistently need 50k–300k sessions all year.",
+        "Crazy Egg escalates quickly too, even though it includes unlimited domains and team members: Starter 5k views (50 recordings) is $29/mo, Plus 50k is $99/mo (+241%), Pro 150k is $249/mo (+152%), and Scale/Enterprise 500k is $599/mo (+141%). Inspectlet softens the curve with higher included ceilings (Free: 500k sessions and 5k recordings on 3 sites; Micro $39 mo for 1M/10k; Startup $79 mo for 2M/25k; Growth $149 mo for 5M/50k, with 15% off on annual billing and higher tiers up to $1,799/mo noted on its site).",
+        "Hotjar (under Contentsquare) lists Growth 7k sessions at $39/mo annual ($49 monthly), then $79/$99 (+103% ann) and $114/$148 (+44% ann), though buyers should double-check exact session-recording caps versus the catalog's 100k/300k/1M volume benchmarks directly with Hotjar. Right around $199/mo—where Lucky Orange Expand sits on annual billing—OpenReplay Dedicated Cloud ($199/mo VM, $0.276/hr) becomes a strong ceiling because it removes caps on recordings, users, and retention."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Entry Paid Tier",
+          "Next Published Tiers",
+          "Biggest Single Jump",
+          "Billing / Caps Note"
+        ],
+        "rows": [
+          [
+            "Lucky Orange",
+            "Build $32 ann / $39 mo (3.5k)",
+            "Grow $72/$90 (10k) · Expand $199/$249 (50k) · Scale $839/$1,049 (300k)",
+            "+322% ann (4.22×) Expand→Scale",
+            "20% annual discount"
+          ],
+          [
+            "Crazy Egg",
+            "Starter $29 (5k views, 50 rec)",
+            "Plus $99 (50k) · Pro $249 (150k) · Scale $599 (500k)",
+            "+241% (3.41×) Starter→Plus",
+            "Unlimited domains & team members"
+          ],
+          [
+            "Inspectlet",
+            "Micro $39 mo / $33.15 ann (1M/10k rec)",
+            "Startup $79/$67.15 (2M/25k) · Growth $149/$126.65 (5M/50k)",
+            "+103% mo Micro→Startup",
+            "Free 500k/5k rec (3 sites) · 15% ann"
+          ],
+          [
+            "Hotjar (Contentsquare)",
+            "Growth 7k: $39 ann / $49 mo",
+            "Plus $79/$99 (300k) · Scale $114/$148 (1M)",
+            "+103% ann Growth→Plus",
+            "Free 1 site, 1 mo retention · 20% ann"
+          ],
+          [
+            "LiveSession",
+            "Basic $54 ann (5k sessions)",
+            "Pro $83 ann (10k sessions)",
+            "+54% ann Basic→Pro",
+            "Free 1k sessions; unlim. seats on Pro"
+          ],
+          [
+            "OpenReplay",
+            "Dedicated Cloud $199 ($0.276/hr)",
+            "Single published managed VM starting price",
+            "Flat VM floor (uncapped)",
+            "No caps on users, recordings, retention"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Non-Traffic Triggers That Force Unexpected Upgrades",
+      "paragraphs": [
+        "Traffic spikes are not the only reason invoices jump. Many teams trigger a paid tier months before hitting their pageview or event ceiling because of site count, team headcount, or commitment timing.",
+        "Review every secondary cap before choosing an entry plan:"
+      ],
+      "bullets": [
+        "Site & domain caps: Umami Hobby allows 1 site (2nd site triggers $20/mo Pro); Cabin Free allows 1 domain (2nd triggers $14/mo Plus, 11th triggers $45/mo Pro); Inspectlet Free caps at 3 sites (4th triggers $39/mo Micro); Swetrix caps Standard at 10 sites ($19) vs Plus 100 sites ($39) while keeping 50M events flat; Rybbit Standard allows 5 sites vs unlimited on Pro ($26/mo annual).",
+        "Seat & member caps: Simple Analytics adds +$20/mo per extra user on top of its $20/mo 100k plan; GrowthBook Pro charges $40/seat/mo (5 seats = $200, 10 seats = $400, 30 seats = $1,200); Kissmetrics Free stops at 3 seats (4th jumps to $99/mo Growth); Plausible 10k tiers step from 1 to 3 to 10 seats ($9 → $14 → $19).",
+        "Annual billing timing: committing annually saves 15% (Inspectlet), ~17% / 2 months (Plausible, Fathom, Seline), or 20% (Hotjar, Lucky Orange). Paying yearly too early locks in headroom you may not use—or leaves you upgrading mid-year after a launch spike."
+      ]
+    },
+    {
+      "heading": "How to Forecast a 12-Month Analytics Budget",
+      "paragraphs": [
+        "Before approving an annual contract, model your normal month alongside a 2× growth month and a 5× launch spike. That three-row stress test quickly separates predictable ladders from surprise cliffs.",
+        "If you want to run those 2× and 5× scenarios across verified vendors inside Excel, TrackGadwall provides a free 10-tool sample workbook (same 5-sheet live-formula layout, 10 commercial and 6 open-source rows) and a $12 one-time full workbook with the complete published dataset. Always confirm final tier limits, live PAYG overages, retention periods, and privacy compliance terms directly on each vendor's pricing page—December 2026 figures here are budgeting estimates only."
+      ],
+      "bullets": [
+        "Separate pageviews from custom events: product apps commonly fire multiple custom events per visit, consuming event allowances much faster than raw pageview counts suggest.",
+        "Sample or cap session recordings separately: on Umami Cloud Pro, cutting recordings from 20k to 5k saves $75/mo immediately ($100 down to $25).",
+        "Check site and seat limits before comparing traffic caps: a slightly pricier unlimited-seat plan (Fathom, Rybbit Pro, Crazy Egg, PostHog, Mixpanel) often beats a low base price plus per-seat add-ons.",
+        "Price the exit ramp above steep cliffs: once recording bills approach $199/mo or event bills climb past $250/mo, compare Swetrix's 50M event ceiling ($19–$39/mo), OpenReplay Dedicated Cloud ($199/mo), or self-hosted OSS options.",
+        "Verify monthly vs annual flexibility: start on monthly billing during product launches, then lock in 15%–20% annual discounts once 3–6 months of stable usage confirm your bracket."
+      ]
+    }
+  ]
+}

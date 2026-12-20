@@ -1,0 +1,104 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "track-gadwall-dir",
+  "compatibility_date": "2025-11-18",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "main": "src/worker/index.ts",
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "./dist/client"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "triggers": {
+    "crons": [
+      "0 9 * * *"
+    ]
+  },
+  "vars": {
+    "SITE_STAGE": "prod",
+    "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+    "INDEXNOW_KEY": "ef05aad9beeb88c4be19320b8402cf67"
+  },
+  "routes": [
+    {
+      "pattern": "trackgadwall.windseed.app/*",
+      "zone_name": "windseed.app"
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "track-gadwall-dir-db",
+      "database_id": "3273ba28-fd9a-4ae2-a0d2-99591d206725",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "services": [
+    {
+      "binding": "WINDSEED_AUTH",
+      "service": "windseed-app"
+    }
+  ],
+  "env": {
+    "dev": {
+      "name": "track-gadwall-dir-dev",
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
+        "INDEXNOW_KEY": "ef05aad9beeb88c4be19320b8402cf67"
+      },
+      "routes": [
+        {
+          "pattern": "trackgadwall-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "track-gadwall-dir-db-dev",
+          "database_id": "8ec00412-f188-4c2c-b44f-60995153335c",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ]
+    },
+    "prod": {
+      "name": "track-gadwall-dir",
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "ef05aad9beeb88c4be19320b8402cf67"
+      },
+      "routes": [
+        {
+          "pattern": "trackgadwall.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "track-gadwall-dir-db",
+          "database_id": "3273ba28-fd9a-4ae2-a0d2-99591d206725",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ]
+    }
+  }
+}

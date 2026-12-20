@@ -1,0 +1,1178 @@
+[
+  {
+    "slug": "plausible",
+    "name": "Plausible Analytics",
+    "source": "https://plausible.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "fathom",
+    "name": "Fathom Analytics",
+    "source": "https://usefathom.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "posthog",
+    "name": "PostHog",
+    "source": "https://posthog.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "mixpanel",
+    "name": "Mixpanel",
+    "source": "https://mixpanel.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "amplitude",
+    "name": "Amplitude",
+    "source": "https://amplitude.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "heap",
+    "name": "Heap",
+    "source": "https://www.heap.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "hotjar",
+    "name": "Hotjar",
+    "source": "https://www.hotjar.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "fullstory",
+    "name": "Fullstory",
+    "source": "https://www.fullstory.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "logrocket",
+    "name": "LogRocket",
+    "source": "https://logrocket.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "clarity",
+    "name": "Microsoft Clarity",
+    "source": "https://clarity.microsoft.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "pendo",
+    "name": "Pendo",
+    "source": "https://www.pendo.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "contentsquare",
+    "name": "Contentsquare",
+    "source": "https://contentsquare.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "smartlook",
+    "name": "Smartlook",
+    "source": "https://www.smartlook.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "mouseflow",
+    "name": "Mouseflow",
+    "source": "https://mouseflow.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "crazyegg",
+    "name": "Crazy Egg",
+    "source": "https://www.crazyegg.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "luckyorange",
+    "name": "Lucky Orange",
+    "source": "https://www.luckyorange.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "inspectlet",
+    "name": "Inspectlet",
+    "source": "https://www.inspectlet.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "vwo-insights",
+    "name": "VWO Insights",
+    "source": "https://vwo.com/insights/",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "matomo",
+    "name": "Matomo",
+    "source": "https://matomo.org",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "umami",
+    "name": "Umami",
+    "source": "https://umami.is",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "simpleanalytics",
+    "name": "Simple Analytics",
+    "source": "https://www.simpleanalytics.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "pirsch",
+    "name": "Pirsch",
+    "source": "https://pirsch.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "swetrix",
+    "name": "Swetrix",
+    "source": "https://swetrix.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "ackee",
+    "name": "Ackee",
+    "source": "https://ackee.electerious.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "goatcounter",
+    "name": "GoatCounter",
+    "source": "https://www.goatcounter.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "goaccess",
+    "name": "GoAccess",
+    "source": "https://goaccess.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "openreplay",
+    "name": "OpenReplay",
+    "source": "https://openreplay.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "highlight",
+    "name": "Highlight.io",
+    "source": "https://www.highlight.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "countly",
+    "name": "Countly",
+    "source": "https://countly.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "aptabase",
+    "name": "Aptabase",
+    "source": "https://aptabase.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "rybbit",
+    "name": "Rybbit",
+    "source": "https://www.rybbit.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "datafast",
+    "name": "DataFast",
+    "source": "https://datafa.st",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "cabin",
+    "name": "Cabin",
+    "source": "https://withcabin.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "counter-dev",
+    "name": "Counter.dev",
+    "source": "https://counter.dev",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "microanalytics",
+    "name": "Microanalytics",
+    "source": "https://microanalytics.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "seline",
+    "name": "Seline",
+    "source": "https://seline.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "openpanel",
+    "name": "OpenPanel",
+    "source": "https://openpanel.dev",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "litlyx",
+    "name": "Litlyx",
+    "source": "https://litlyx.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "medama",
+    "name": "Medama",
+    "source": "https://oss.medama.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "shynet",
+    "name": "Shynet",
+    "source": "https://github.com/milesmcc/shynet",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "hyperdx",
+    "name": "HyperDX",
+    "source": "https://www.hyperdx.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "june",
+    "name": "June",
+    "source": "https://www.june.so",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "koala",
+    "name": "Koala",
+    "source": "https://getkoala.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "userpilot",
+    "name": "Userpilot",
+    "source": "https://userpilot.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "appcues",
+    "name": "Appcues",
+    "source": "https://www.appcues.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "chameleon",
+    "name": "Chameleon",
+    "source": "https://www.chameleon.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "walkme",
+    "name": "WalkMe",
+    "source": "https://www.walkme.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "whatfix",
+    "name": "Whatfix",
+    "source": "https://whatfix.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "gainsight-px",
+    "name": "Gainsight PX",
+    "source": "https://www.gainsight.com/product-experience/",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "glassbox",
+    "name": "Glassbox",
+    "source": "https://www.glassbox.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "quantum-metric",
+    "name": "Quantum Metric",
+    "source": "https://www.quantummetric.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "sessioncam",
+    "name": "SessionRewind",
+    "source": "https://sessionrewind.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "livesession",
+    "name": "LiveSession",
+    "source": "https://livesession.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "uxcam",
+    "name": "UXCam",
+    "source": "https://uxcam.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "sprig",
+    "name": "Sprig",
+    "source": "https://sprig.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "maze",
+    "name": "Maze",
+    "source": "https://maze.co",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "usertesting",
+    "name": "UserTesting",
+    "source": "https://www.usertesting.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "dovetail",
+    "name": "Dovetail",
+    "source": "https://dovetail.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "statsig",
+    "name": "Statsig",
+    "source": "https://www.statsig.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "eppo",
+    "name": "Eppo",
+    "source": "https://www.geteppo.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "growthbook",
+    "name": "GrowthBook",
+    "source": "https://www.growthbook.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "kubit",
+    "name": "Kubit",
+    "source": "https://www.kubit.ai",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "indicative",
+    "name": "mParticle",
+    "source": "https://www.mparticle.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "segment",
+    "name": "Twilio Segment",
+    "source": "https://segment.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "rudderstack",
+    "name": "RudderStack",
+    "source": "https://www.rudderstack.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "snowplow",
+    "name": "Snowplow",
+    "source": "https://snowplow.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "jitsu",
+    "name": "Jitsu",
+    "source": "https://jitsu.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "june-so",
+    "name": "Clearbit Reveal",
+    "source": "https://clearbit.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "ga4",
+    "name": "Google Analytics 4",
+    "source": "https://marketingplatform.google.com/about/analytics/",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "piwik-pro",
+    "name": "Piwik PRO",
+    "source": "https://piwik.pro",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "koko-analytics",
+    "name": "Koko Analytics",
+    "source": "https://www.kokoanalytics.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "independent-analytics",
+    "name": "Independent Analytics",
+    "source": "https://independentwp.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "burst-statistics",
+    "name": "Burst Statistics",
+    "source": "https://burst-statistics.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "finteza",
+    "name": "Finteza",
+    "source": "https://www.finteza.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "clicky",
+    "name": "Clicky",
+    "source": "https://clicky.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "statcounter",
+    "name": "StatCounter",
+    "source": "https://statcounter.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "woopra",
+    "name": "Woopra",
+    "source": "https://www.woopra.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "kissmetrics",
+    "name": "Kissmetrics",
+    "source": "https://www.kissmetrics.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "chartbeat",
+    "name": "Chartbeat",
+    "source": "https://chartbeat.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "parsely",
+    "name": "Parse.ly",
+    "source": "https://www.parse.ly",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "marfeel",
+    "name": "Marfeel",
+    "source": "https://www.marfeel.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "piano-analytics",
+    "name": "Piano Analytics",
+    "source": "https://piano.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "seal-metrics",
+    "name": "SealMetrics",
+    "source": "https://sealmetrics.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "user-maven",
+    "name": "Usermaven",
+    "source": "https://usermaven.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "wide-angle",
+    "name": "Wide Angle Analytics",
+    "source": "https://wideangle.co",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "publytics",
+    "name": "Publytics",
+    "source": "https://publytics.net",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "counterscale",
+    "name": "Counterscale",
+    "source": "https://counterscale.dev",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "vmetrics",
+    "name": "Vemetric",
+    "source": "https://vemetric.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "rybbit-alt",
+    "name": "DataBuddy",
+    "source": "https://www.databuddy.cc",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "splitbee",
+    "name": "Splitbee",
+    "source": "https://splitbee.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "telemetrydeck",
+    "name": "TelemetryDeck",
+    "source": "https://telemetrydeck.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "firebase-analytics",
+    "name": "Firebase Analytics",
+    "source": "https://firebase.google.com/products/analytics",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "appsflyer",
+    "name": "AppsFlyer",
+    "source": "https://www.appsflyer.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "branch",
+    "name": "Branch",
+    "source": "https://www.branch.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "singular",
+    "name": "Singular",
+    "source": "https://www.singular.net",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "kochava",
+    "name": "Kochava",
+    "source": "https://www.kochava.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "tenjin",
+    "name": "Tenjin",
+    "source": "https://tenjin.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "airbridge",
+    "name": "Airbridge",
+    "source": "https://www.airbridge.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "triplewhale",
+    "name": "Triple Whale",
+    "source": "https://www.triplewhale.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "northbeam",
+    "name": "Northbeam",
+    "source": "https://www.northbeam.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "hyros",
+    "name": "HYROS",
+    "source": "https://hyros.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "cometly",
+    "name": "Cometly",
+    "source": "https://www.cometly.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "wicked-reports",
+    "name": "Wicked Reports",
+    "source": "https://www.wickedreports.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "rockerbox",
+    "name": "Rockerbox",
+    "source": "https://www.rockerbox.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "dreamdata",
+    "name": "Dreamdata",
+    "source": "https://dreamdata.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "hockeystack",
+    "name": "HockeyStack",
+    "source": "https://www.hockeystack.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "factors-ai",
+    "name": "Factors.ai",
+    "source": "https://www.factors.ai",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "attribution-app",
+    "name": "Attribution",
+    "source": "https://www.attributionapp.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "dub-analytics",
+    "name": "Dub Analytics",
+    "source": "https://dub.co/analytics",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "firstpromoter",
+    "name": "FirstPromoter",
+    "source": "https://firstpromoter.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "polar-analytics",
+    "name": "Polar Analytics",
+    "source": "https://www.polaranalytics.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "lifetimely",
+    "name": "Lifetimely",
+    "source": "https://www.lifetimely.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "elevar",
+    "name": "Elevar",
+    "source": "https://www.getelevar.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "littledata",
+    "name": "Littledata",
+    "source": "https://www.littledata.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "peel",
+    "name": "Peel Insights",
+    "source": "https://www.peelinsights.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "chartmogul",
+    "name": "ChartMogul",
+    "source": "https://chartmogul.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "baremetrics",
+    "name": "Baremetrics",
+    "source": "https://baremetrics.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "profitwell",
+    "name": "Paddle Retain",
+    "source": "https://www.paddle.com/profitwell-metrics",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "putler",
+    "name": "Putler",
+    "source": "https://www.putler.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "correlated",
+    "name": "Inflection",
+    "source": "https://www.inflection.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "calixa",
+    "name": "HeadsUp",
+    "source": "https://www.usepylon.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "zengain",
+    "name": "ChurnZero",
+    "source": "https://churnzero.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "vitally",
+    "name": "Vitally",
+    "source": "https://www.vitally.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "custify",
+    "name": "Custify",
+    "source": "https://www.custify.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "planhat",
+    "name": "Planhat",
+    "source": "https://www.planhat.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "cloudflare-wa",
+    "name": "Cloudflare Web Analytics",
+    "source": "https://www.cloudflare.com/web-analytics/",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "vercel-analytics",
+    "name": "Vercel Web Analytics",
+    "source": "https://vercel.com/analytics",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "netlify-analytics",
+    "name": "Netlify Analytics",
+    "source": "https://www.netlify.com/products/analytics/",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "ahrefs-wa",
+    "name": "Ahrefs Web Analytics",
+    "source": "https://ahrefs.com/web-analytics",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "metricool",
+    "name": "Metricool",
+    "source": "https://metricool.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "similarweb",
+    "name": "Similarweb",
+    "source": "https://www.similarweb.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "yandex-metrica",
+    "name": "Yandex Metrica",
+    "source": "https://metrica.yandex.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "heatmap-com",
+    "name": "heatmap.com",
+    "source": "https://www.heatmap.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "attention-insight",
+    "name": "Attention Insight",
+    "source": "https://attentioninsight.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "browsee",
+    "name": "Browsee",
+    "source": "https://browsee.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "livescribe",
+    "name": "UXtweak",
+    "source": "https://www.uxtweak.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "useberry",
+    "name": "Useberry",
+    "source": "https://www.useberry.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "lyssna",
+    "name": "Lyssna",
+    "source": "https://www.lyssna.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "lookback",
+    "name": "Lookback",
+    "source": "https://www.lookback.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "userzoom",
+    "name": "UserZoom",
+    "source": "https://www.userzoom.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "clicktale",
+    "name": "ClickHeat",
+    "source": "https://www.dugwood.com/clickheat/",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "sentry-replay",
+    "name": "Sentry Session Replay",
+    "source": "https://sentry.io/for/session-replay/",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "datadog-rum",
+    "name": "Datadog RUM",
+    "source": "https://www.datadoghq.com/product/real-user-monitoring/",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "newrelic-rum",
+    "name": "New Relic Browser",
+    "source": "https://newrelic.com/platform/browser-monitoring",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "bugsee",
+    "name": "Bugsee",
+    "source": "https://www.bugsee.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "instabug",
+    "name": "Luciq",
+    "source": "https://www.instabug.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "embrace",
+    "name": "Embrace",
+    "source": "https://embrace.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "flurry",
+    "name": "Flurry Analytics",
+    "source": "https://www.flurry.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "gameanalytics",
+    "name": "GameAnalytics",
+    "source": "https://www.gameanalytics.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "devtodev",
+    "name": "devtodev",
+    "source": "https://www.devtodev.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "bytebrew",
+    "name": "ByteBrew",
+    "source": "https://bytebrew.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "sensor-tower",
+    "name": "Sensor Tower",
+    "source": "https://sensortower.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "data-ai",
+    "name": "Appfigures",
+    "source": "https://appfigures.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "adapty",
+    "name": "Adapty",
+    "source": "https://adapty.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "revenuecat",
+    "name": "RevenueCat",
+    "source": "https://www.revenuecat.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "superwall",
+    "name": "Superwall",
+    "source": "https://superwall.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "glassfy",
+    "name": "Qonversion",
+    "source": "https://qonversion.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "screeb",
+    "name": "Screeb",
+    "source": "https://screeb.app",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "refiner",
+    "name": "Refiner",
+    "source": "https://refiner.io",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "userflow",
+    "name": "Userflow",
+    "source": "https://www.userflow.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "tinybird",
+    "name": "Tinybird Analytics",
+    "source": "https://www.tinybird.co",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "metabase",
+    "name": "Metabase",
+    "source": "https://www.metabase.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "superset",
+    "name": "Apache Superset",
+    "source": "https://superset.apache.org",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "lightdash",
+    "name": "Lightdash",
+    "source": "https://www.lightdash.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "evidence",
+    "name": "Evidence",
+    "source": "https://evidence.dev",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "cabin-alt",
+    "name": "Tinylytics",
+    "source": "https://tinylytics.app",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "overtracking",
+    "name": "Overtracking",
+    "source": "https://overtracking.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  },
+  {
+    "slug": "humblytics",
+    "name": "Humblytics",
+    "source": "https://humblytics.com",
+    "logo": "Official favicon / Google S2 128px PNG converted to WebP",
+    "preview": "Live homepage screenshot captured 2026-12-20"
+  }
+]

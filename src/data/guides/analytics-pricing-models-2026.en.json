@@ -1,0 +1,281 @@
+{
+  "slug": "analytics-pricing-models-2026",
+  "locale": "en",
+  "title": "Product & Web Analytics Pricing Models (2026)",
+  "summary": "Compare pageview brackets, metered event & session recording allowances, per-seat tools, and self-hosted open-source options using live 2026 USD data.",
+  "updatedAt": "2026-12-20",
+  "readMin": 8,
+  "sections": [
+    {
+      "heading": "How the 168 Tracked Analytics Tools Charge in 2026",
+      "paragraphs": [
+        "Across the 168 analytics tools in TrackGadwall's directory, most vendors still hide pricing behind sales calls. Exactly 123 platforms use enterprise custom quotes, while only 45 publish clear self-serve USD pricing or free self-hosted options.",
+        "Those 45 published options split into four distinct billing models: 25 volume-tiered plans, 15 self-hosted open-source tools, 4 event-metered platforms (PostHog, Mixpanel, Statsig, and Umami), and 1 pure seat-based tool (GrowthBook). Comparing headline monthly prices across these groups often misleads buyers because each vendor counts a different unit—pageviews, custom events, session recordings, sites, or seats.",
+        "All figures in this guide are public USD list prices verified on December 20, 2026. They are intended for budgeting reference only, not as formal vendor quotes, tax estimates, or legal and privacy compliance advice."
+      ],
+      "bullets": [
+        "Volume-tiered (25 tools): fixed monthly brackets capped by pageviews, events, or recorded sessions, sometimes paired with site or seat limits.",
+        "Event-metered (4 tools): free or base monthly allowances for events and session recordings, plus pay-as-you-go charges beyond those caps.",
+        "Seat-based (1 tool): pricing scales directly with team member count rather than traffic volume (GrowthBook Cloud Pro).",
+        "Self-hosted open-source (15 dedicated OSS entries, plus self-hosted cores from commercial vendors): $0 software license, with hosting, storage, backups, and maintenance handled internally."
+      ]
+    },
+    {
+      "heading": "Model 1: Volume-Tiered Pageview, Event & Recording Brackets",
+      "paragraphs": [
+        "Volume-tiered billing dominates lightweight web analytics, mobile SDKs, and session recording tools. You pick a bracket sized for your expected monthly traffic or recordings, and you pay the flat tier fee whether you use 20% or 99% of that cap.",
+        "The tradeoff is predictability versus wasted headroom. A marketing site holding steady at 80k monthly views fits neatly inside Fathom's 100k bracket ($15/mo monthly, $12.50/mo billed annually), whereas crossing 100k forces an immediate step up to the 200k tier ($25/mo monthly). Meanwhile, tools like Swetrix and Rybbit shift the bottleneck away from traffic: Swetrix caps both Standard ($19/mo) and Plus ($39/mo) at 50M events, so buyers upgrade mainly for extra sites and seats.",
+        "Session recording tools follow the same bracket logic but carry much higher unit prices per thousand visits. Hotjar (now under Contentsquare), Crazy Egg, Lucky Orange, Inspectlet, and LiveSession all sell recording or tracked-view blocks, while OpenReplay Dedicated Cloud breaks the pattern by charging a flat $199/mo managed VM ($0.276/hr) with no caps on users, recordings, or retention."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Category",
+          "Published Tiers (USD / mo)",
+          "Included Cap",
+          "Seats / Sites & Annual Savings"
+        ],
+        "rows": [
+          [
+            "Plausible Analytics",
+            "Web analytics",
+            "Starter $9 / Growth $14 / Business $19 (10k)",
+            "10k pageviews (scales to 10M+ on site)",
+            "1/1, 3/3, 10/10 · ~17% annual"
+          ],
+          [
+            "Fathom Analytics",
+            "Web analytics",
+            "$15 / $25 / $45",
+            "100k / 200k / 500k views",
+            "Unlimited seats, 50 sites · ~17% annual"
+          ],
+          [
+            "Seline",
+            "Web analytics",
+            "$9 / $24 / $59 / $99 / $249 / $349",
+            "10k / 100k / 500k / 1M / 5M / 10M events",
+            "Yearly saves 2 mo (~17%)"
+          ],
+          [
+            "Pirsch",
+            "Web analytics",
+            "Standard $6 / Plus $12 (10k)",
+            "10k pageviews",
+            "Unlimited members, 50 sites"
+          ],
+          [
+            "Simple Analytics",
+            "Web analytics",
+            "Free / $20 Starter 100k",
+            "20k Free / 100k views Starter",
+            "1 seat Starter (+$20/mo per extra user)"
+          ],
+          [
+            "Cabin",
+            "Web analytics",
+            "Free / $14 Plus / $45 Pro",
+            "10k / 100k / 500k views",
+            "1/1 Free, 2 seats & 10 sites Plus, 50 sites Pro"
+          ],
+          [
+            "Swetrix",
+            "OSS cloud",
+            "$19 Standard / $39 Plus",
+            "50M events on both tiers",
+            "10/10 Std, 25 seats & 100 sites Plus"
+          ],
+          [
+            "Rybbit",
+            "OSS cloud",
+            "$13 Standard / $26 Pro (annual)",
+            "Event cap not published in catalog",
+            "3/5 Std, unlimited sites & seats Pro"
+          ],
+          [
+            "Aptabase",
+            "Mobile SDK",
+            "Free / $10 / $40 / $140 (up to $450)",
+            "20k / 200k / 1M / 5M events",
+            "Unlimited apps on Free; no overage fees"
+          ],
+          [
+            "Kissmetrics",
+            "Product analytics",
+            "Free / $99 Growth / $299 Power",
+            "100k / 500k / 2M events",
+            "3 seats on Free tier"
+          ],
+          [
+            "Hotjar (Contentsquare)",
+            "Session recording",
+            "Free / $39 / $79 / $114 ann ($49 / $99 / $148 mo)",
+            "Free 35k; Growth 7k sessions (100k / 300k / 1M)",
+            "Free: 1 site, 1 mo retention · 20% annual"
+          ],
+          [
+            "Crazy Egg",
+            "Session recording",
+            "$29 / $99 / $249 / $599",
+            "5k / 50k / 150k / 500k views (50 rec Starter)",
+            "Unlimited domains & team members"
+          ],
+          [
+            "Lucky Orange",
+            "Session recording",
+            "$32 / $72 / $199 / $839 ann ($39–$1,049 mo)",
+            "3.5k / 10k / 50k / 300k sessions",
+            "20% annual discount"
+          ],
+          [
+            "Inspectlet",
+            "Session recording",
+            "Free / $39 / $79 / $149 (up to $1,799)",
+            "500k/5k rec Free; up to 5M/50k rec Growth",
+            "Free: 3 sites · 15% annual discount"
+          ],
+          [
+            "LiveSession",
+            "Session recording",
+            "Free / $54 Basic / $83 Pro (annual)",
+            "1k / 5k / 10k sessions",
+            "Unlimited seats on Pro"
+          ],
+          [
+            "OpenReplay",
+            "OSS cloud",
+            "$199 Dedicated Cloud ($0.276/hr)",
+            "No caps on users, recordings, or retention",
+            "Single managed VM pricing"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Model 2: Event-Metered & Recording Usage Billing",
+      "paragraphs": [
+        "Product analytics vendors increasingly start with generous monthly free allowances and charge pay-as-you-go rates only after usage crosses those lines. Instead of paying $99 upfront for a starter bracket, early-stage SaaS teams can track real product usage at $0 while keeping unlimited seats.",
+        "Four platforms in TrackGadwall's catalog use this model: PostHog, Mixpanel, Statsig, and Umami Cloud. PostHog resets free allowances every month for 1M events, 5k session recordings, and 1M feature flag requests with unlimited seats. Mixpanel offers unlimited seats, 1M events, and 10k session recordings on its Free tier, while its Growth Base starts at $0 up to 2M events and 25k recordings. Buyers approaching those limits must verify current above-cap per-unit rates directly on PostHog and Mixpanel's live pricing pages, as our catalog snapshot records the included base allowances and PAYG structure only.",
+        "Watch out for the dual-meter trap when events and session recordings are billed separately. On Umami Cloud Pro ($20/mo for 1M events, 20 sites, 10 seats, and 0 recordings included), overages cost $3 per 100k extra events and $5 per 1k session recordings. Adding just 5k recordings to a 1M-event month costs $20 + $25 = $45/mo—meaning recordings cost more than the base subscription itself. By contrast, Statsig Pro ($150/mo) bundles 5M events and 100k session recordings, charging $5 per 100k extra events beyond 5M."
+      ],
+      "bullets": [
+        "PostHog: $0/mo up to 1M events, 5k session recordings, and 1M feature flag requests; unlimited seats; PAYG applies past free caps.",
+        "Mixpanel: Free covers unlimited seats, 1M events, and 10k recordings; Growth Base starts at $0 up to 2M events and 25k recordings included.",
+        "Umami Cloud: Hobby $0 (100k events, 1 site, 1 seat); Pro $20/mo (1M events, 20 sites, 10 seats) + $3/100k extra events and $5/1k recordings.",
+        "Statsig Pro: $150/mo including 5M events and 100k session recordings, plus $5 per 100k overage events."
+      ]
+    },
+    {
+      "heading": "Model 3: Seat-Based Pricing & Hidden Team Multipliers",
+      "paragraphs": [
+        "Pure seat-based pricing is rare in web analytics but common in experimentation tools where cross-functional access drives value. In our catalog, GrowthBook Cloud Pro is the only pure seat-based tool at $40/seat/mo (up to 30 users, 3 projects, unlimited experiments and feature flags). That means 5 seats cost $200/mo, 10 seats cost $400/mo, and 30 seats reach $1,200/mo regardless of whether traffic is 10k or 10M events.",
+        "Even when vendors advertise volume-tiered plans, per-seat add-ons and seat caps quietly multiply the real bill. Simple Analytics charges $20/mo for its 100k Starter tier with 1 user, then adds $20/mo for every additional user—so a 5-person team pays $100/mo before exceeding 100k pageviews.",
+        "Other tools enforce hard seat and site walls that force early upgrades. Plausible's 10k tiers step from $9 (1 site, 1 seat) to $14 (3 sites, 3 seats) and $19 (10 sites, 10 seats). Cabin Free limits teams to 1 domain and 1 seat; Umami Hobby allows 1 site and 1 seat; Swetrix Standard caps teams at 10 sites and 10 seats; and Rybbit Standard caps accounts at 5 sites and 3 seats. Buyers with agencies, multiple domains, or large product teams often save money right away by choosing unlimited-seat plans such as Fathom, Pirsch, PostHog, Mixpanel, Crazy Egg, LiveSession Pro ($83/mo), Rybbit Pro ($26/mo annual), or OpenReplay Dedicated Cloud ($199/mo)."
+      ]
+    },
+    {
+      "heading": "Model 4: Self-Hosted Open-Source & License Considerations",
+      "paragraphs": [
+        "Self-hosting eliminates per-event vendor bills, trading predictable SaaS subscriptions for internal cloud and engineering effort. TrackGadwall tracks 15 dedicated self-hosted open-source entries (including Matomo under GPL-3.0, Apache Superset under Apache-2.0, and GoAccess under MIT), plus open-source self-hosted editions offered alongside paid clouds by Plausible, Umami, PostHog, Swetrix, Rybbit, Aptabase, GrowthBook, and OpenReplay.",
+        "License terms matter when commercial teams host, modify, or redistribute analytics software. Permissive MIT licenses (Umami, Aptabase, PostHog core) place fewer obligations on internal modification than strong copyleft AGPL-3.0 licenses (Plausible, Swetrix, Rybbit). Always review the actual license file in each vendor's repository—for example, GrowthBook and OpenReplay provide free self-hosted cores, though our catalog snapshot does not list an SPDX license tag for them.",
+        "Treat $0 license cost as the starting line, not the total cost of ownership. Teams still budget for virtual machines, database storage, TLS certificates, backups, upgrades, and on-call troubleshooting. Small teams below 100k–1M events frequently spend less in total on a $9–$26/mo hosted plan than on staff hours maintaining a self-hosted stack."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Billing Model",
+          "Free / Base Allowance",
+          "Usage / Seat Rate",
+          "OSS License (Catalog)"
+        ],
+        "rows": [
+          [
+            "PostHog",
+            "Event-metered",
+            "$0: 1M ev, 5k rec, 1M flags",
+            "PAYG above free cap (unlimited seats)",
+            "MIT (core) · 41,668 stars"
+          ],
+          [
+            "Mixpanel",
+            "Event-metered",
+            "Free: 1M ev / 10k rec; Growth Base: $0 to 2M / 25k",
+            "Metered above Growth Base (unlimited seats)",
+            "Commercial SaaS"
+          ],
+          [
+            "Umami",
+            "Event-metered",
+            "Hobby $0 (100k, 1/1); Pro $20 (1M, 20/10)",
+            "+$3 / 100k extra ev · +$5 / 1k rec",
+            "MIT · 40,911 stars"
+          ],
+          [
+            "Statsig",
+            "Event-metered",
+            "Pro $150: 5M ev, 100k rec",
+            "+$5 / 100k extra events",
+            "Commercial SaaS"
+          ],
+          [
+            "GrowthBook",
+            "Seat-based",
+            "Self-hosted core & Cloud starter",
+            "$40 / seat / mo (up to 30 users, 3 projects)",
+            "Verify repo license"
+          ],
+          [
+            "Plausible",
+            "Volume-tiered / OSS",
+            "30-day cloud trial; $9–$19 at 10k",
+            "Higher volume tiers on vendor site",
+            "AGPL-3.0 · 30,180 stars"
+          ],
+          [
+            "Swetrix",
+            "Volume-tiered / OSS",
+            "Cloud trial; $19 Std / $39 Plus",
+            "50M ev cap; priced by sites & seats",
+            "AGPL-3.0 · 1,241 stars"
+          ],
+          [
+            "Rybbit",
+            "Volume-tiered / OSS",
+            "$13 Std / $26 Pro (annual billing)",
+            "Pro: unlimited sites/seats, 5-yr retention",
+            "AGPL-3.0 · 13,512 stars"
+          ],
+          [
+            "Aptabase",
+            "Volume-tiered / OSS",
+            "Free 20k ev (unlimited apps)",
+            "$10 (200k) / $40 (1M) / $140 (5M)",
+            "MIT · 1,905 stars"
+          ],
+          [
+            "OpenReplay",
+            "Dedicated VM / OSS",
+            "Self-hosted OSS core free",
+            "$199/mo VM ($0.276/hr), uncapped",
+            "Verify repo license"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Choosing the Right Model for Your Budget",
+      "paragraphs": [
+        "Match your billing model to the variable that grows fastest inside your business. A company with high organic traffic and one analyst benefits from a completely different pricing structure than a five-person SaaS team collecting 5k daily events and running feature flags.",
+        "If your team wants editable live-formula spreadsheets to test these models side by side against your own traffic, seat, and site counts, TrackGadwall offers a free 10-tool sample Excel workbook (5 sheets, including 10 commercial and 6 open-source rows) and a $12 one-time full workbook covering the complete verified dataset."
+      ],
+      "bullets": [
+        "Multi-site agencies & content publishers: favor unlimited-seat, multi-site brackets like Fathom (50 sites, $15–$45/mo), Pirsch (50 sites, $6–$12 at 10k), Swetrix ($19–$39/mo), or Rybbit Pro ($26/mo annual).",
+        "Early-stage SaaS & product teams: start with PostHog or Mixpanel free monthly allowances, or Umami Cloud Pro ($20/mo) when you want fixed event overages ($3/100k) without a steep bracket cliff.",
+        "UX & session recording buyers: price recordings separately from pageviews; compare Inspectlet, Hotjar, Lucky Orange, LiveSession, and Statsig Pro ($150/mo with 100k recordings) against OpenReplay Dedicated Cloud ($199/mo uncapped).",
+        "Experimentation-heavy teams: compare GrowthBook's $40/seat/mo model directly against Statsig Pro ($150/mo flat for 5M events) and PostHog's 1M free monthly flag requests as headcount grows.",
+        "Strict self-hosting teams: verify repository licenses (MIT vs AGPL-3.0 vs GPL-3.0) and price database plus maintenance hours before treating $0 license cost as free.",
+        "Final procurement reminder: confirm live prices, above-cap PAYG unit rates, data retention periods, sampling rules, and privacy obligations directly with each vendor—December 2026 list prices here are budgeting references only."
+      ]
+    }
+  ]
+}
