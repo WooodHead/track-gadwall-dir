@@ -27,6 +27,10 @@
     {
       "pattern": "trackgadwall.windseed.app/*",
       "zone_name": "windseed.app"
+    },
+    {
+      "pattern": "trackgadwall-dev.windseed.app/*",
+      "zone_name": "windseed.app"
     }
   ],
   "d1_databases": [
@@ -44,34 +48,6 @@
     }
   ],
   "env": {
-    "dev": {
-      "name": "track-gadwall-dir-dev",
-      "vars": {
-        "SITE_STAGE": "dev",
-        "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
-        "INDEXNOW_KEY": "ef05aad9beeb88c4be19320b8402cf67"
-      },
-      "routes": [
-        {
-          "pattern": "trackgadwall-dev.windseed.app/*",
-          "zone_name": "windseed.app"
-        }
-      ],
-      "d1_databases": [
-        {
-          "binding": "DB",
-          "database_name": "track-gadwall-dir-db-dev",
-          "database_id": "8ec00412-f188-4c2c-b44f-60995153335c",
-          "migrations_dir": "migrations"
-        }
-      ],
-      "services": [
-        {
-          "binding": "WINDSEED_AUTH",
-          "service": "windseed-app-dev"
-        }
-      ]
-    },
     "prod": {
       "name": "track-gadwall-dir",
       "vars": {
@@ -82,6 +58,10 @@
       "routes": [
         {
           "pattern": "trackgadwall.windseed.app/*",
+          "zone_name": "windseed.app"
+        },
+        {
+          "pattern": "trackgadwall-dev.windseed.app/*",
           "zone_name": "windseed.app"
         }
       ],
